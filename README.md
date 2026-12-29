@@ -1,6 +1,6 @@
 # Brewster Smyers
 
-I'm a mechanical engineering student at Bucknell (class of 2028). I design parts, simulate them and program the machines that cut them. I also direct AI coding agents, mostly Claude Code, to build the engineering software I want and can't buy, and I check what they make against hand calculations, published data and the CAD.
+I'm a mechanical engineering junior at Bucknell, and I've always liked making things I can use. I design parts, simulate them and program the machines that cut them. I also direct AI coding agents, mostly Claude Code, to build the engineering software I want and can't buy.
 
 **[Portfolio](https://smyersbw246.github.io/Brewster_Smyers-Engineering-Portfolio/)** · **[Résumé](https://smyersbw246.github.io/Brewster_Smyers-Engineering-Portfolio/resume/)** · **[LinkedIn](https://www.linkedin.com/in/brewstersmyers/)**
 
@@ -18,6 +18,16 @@ I write the requirements and pick the trade-offs, and the agent writes most of t
 - On the nozzle, Fusion said the CNC programs were fine. A script that replays the G-code against the CAD model found two faults that would have scrapped the parts, and both are fixed.
 - In CAM Tutor, each tool, speed and depth cites a written rule, so I can check the reasoning along with the result.
 - [Brewster's Desk](https://smyersbw246.github.io/Brewster_Smyers-Engineering-Portfolio/learning/desk/) is the dashboard I use every day. It pulls my classes, homework and email into one screen, and Claude writes my morning newspaper while ordinary code checks it and sends it.
+
+## About me
+
+I'm from Marblehead, Massachusetts, and grew up on boats in the summer and skis in the winter. I've always taken things apart to figure out how they work.
+
+At St. Paul's School I raced alpine, rowed crew and founded the Ultimate Frisbee team, and I play for Bucknell's team now. I once hiked about 200 miles of the Appalachian Trail through Camp Kieve. I still like having a reason to spend a day outside with other people.
+
+The work I like best ends with something people use. I designed an outdoor chair that seats four to five, then cut, assembled and finished it myself in two days. I'm also learning to separate what a model predicts from what a physical test shows.
+
+[More about me](https://smyersbw246.github.io/Brewster_Smyers-Engineering-Portfolio/about/)
 
 ## Tools
 
